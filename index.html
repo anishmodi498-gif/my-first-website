@@ -2,57 +2,212 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anish | AI/ML Developer</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anish Kumar Modi | Portfolio</title>
 
-    <style>
-        body {
-            background: #101827;
-            color: white;
-            font-family: Arial, sans-serif;
-            text-align: center;
-            padding: 70px 15px;
-        }
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
 
-        h1 {
-            color: #38bdf8;
-            font-size: 32px;
-        }
+body {
+  font-family: Arial, sans-serif;
+  background: #101827;
+  color: white;
+  line-height: 1.7;
+}
 
-        h2 {
-            color: #a5b4fc;
-        }
+header {
+  background: #182438;
+  padding: 20px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+}
 
-        p {
-            color: #d1d5db;
-            font-size: 17px;
-        }
+header h2 {
+  color: #38bdf8;
+}
 
-        button {
-            background: #38bdf8;
-            color: #101827;
-            padding: 14px 25px;
-            border: none;
-            border-radius: 8px;
-            font-size: 16px;
-        }
-    </style>
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 8px;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+section {
+  padding: 75px 20px;
+  text-align: center;
+}
+
+.hero {
+  padding: 110px 20px;
+}
+
+.hero h1 {
+  font-size: 38px;
+}
+
+.hero span {
+  color: #38bdf8;
+}
+
+.hero h2 {
+  color: #a5b4fc;
+}
+
+p {
+  color: #cbd5e1;
+  margin: 12px auto;
+  max-width: 650px;
+}
+
+h2 {
+  color: #38bdf8;
+  margin-bottom: 20px;
+}
+
+.btn {
+  display: inline-block;
+  background: #38bdf8;
+  color: #101827;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  padding: 25px;
+  border-radius: 12px;
+  width: 240px;
+}
+
+.card h3 {
+  color: #38bdf8;
+}
+
+footer {
+  background: #182438;
+  text-align: center;
+  padding: 25px;
+}
+
+@media(max-width: 600px) {
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  nav a {
+    display: inline-block;
+    font-size: 14px;
+  }
+}
+</style>
 </head>
 
 <body>
 
-    <h1>Hi, I'm Anish Kumar Modi 👋</h1>
+<header>
+<h2>Anish Kumar Modi</h2>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
 
-    <h2>Aspiring AI/ML Developer</h2>
+<section class="hero" id="home">
+<h1>Hi, I'm <span>Anish Kumar Modi</span> 👋</h1>
+<h2>Aspiring AI/ML Developer</h2>
+<p>B.Tech CSE Student | Python Enthusiast | Future AI Engineer</p>
+<p>Passionate about technology, artificial intelligence and innovation.</p>
+<a href="#about" class="btn">Discover More</a>
+</section>
 
-    <p>B.Tech CSE Student</p>
+<section id="about">
+<h2>About Me</h2>
+<p>
+Hello! I'm Anish Kumar Modi, a B.Tech Computer Science Engineering student.
+I'm passionate about Python, Artificial Intelligence, Machine Learning and technology.
+I enjoy learning new skills and building innovative solutions.
+</p>
+</section>
 
-    <p>Passionate about Python, Technology and Innovation.</p>
+<section id="skills">
+<h2>My Skills</h2>
+<div class="container">
+<div class="card"><h3>Python</h3></div>
+<div class="card"><h3>HTML & CSS</h3></div>
+<div class="card"><h3>Artificial Intelligence</h3></div>
+<div class="card"><h3>Machine Learning</h3></div>
+<div class="card"><h3>GitHub</h3></div>
+<div class="card"><h3>Problem Solving</h3></div>
+</div>
+</section>
 
-    <button onclick="alert('Welcome to my website!')">
-        Explore My Website
-    </button>
+<section id="projects">
+<h2>My Projects</h2>
+<div class="container">
+<div class="card">
+<h3>Personal Portfolio</h3>
+<p>My personal website built using HTML and CSS.</p>
+</div>
+
+<div class="card">
+<h3>Python Projects</h3>
+<p>My programming journey and experiments.</p>
+</div>
+
+<div class="card">
+<h3>AI/ML Projects</h3>
+<p>Exploring artificial intelligence and machine learning.</p>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Me</h2>
+<p>Let's connect and create something amazing!</p>
+<p>
+GitHub:
+<a href="https://github.com/anishmodi498-gif" style="color:#38bdf8;">
+anishmodi498-gif
+</a>
+</p>
+<p>Email: Add your email address here.</p>
+</section>
+
+<footer>
+<p>© 2026 Anish Kumar Modi | Personal Portfolio</p>
+</footer>
 
 </body>
-</html>
+    </html>
+                                                                           
